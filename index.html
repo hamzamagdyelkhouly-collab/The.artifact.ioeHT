@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <title>THE ARTIFACT – 3D Arena Shooter Web Game</title>
+    <meta
+      name="description"
+      content="Play THE ARTIFACT online—a 3D arena shooter with Story chapters, Boss Waves, Free for All, 7 heroes, custom crosshairs, and PC, Mobile & Controller support."
+    />
+    <meta
+      name="keywords"
+      content="THE ARTIFACT, 3D arena shooter, browser FPS game, Three.js game, controller shooter game, custom crosshair FPS, play free browser game"
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#0b0d12" />
+
+    <!-- OpenGraph Social Card -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="THE ARTIFACT – 3D Arena Shooter Web Game" />
+    <meta
+      property="og:description"
+      content="Play THE ARTIFACT online—a 3D arena shooter with Story chapters, Boss Waves, Free for All, 7 heroes, custom crosshairs, and PC, Mobile & Controller support."
+    />
+    <meta property="og:site_name" content="THE ARTIFACT" />
+
+    <!-- Twitter / X Social Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="THE ARTIFACT – 3D Arena Shooter Web Game" />
+    <meta
+      name="twitter:description"
+      content="Play THE ARTIFACT online—a 3D arena shooter with Story chapters, Boss Waves, Free for All, 7 heroes, custom crosshairs, and PC, Mobile & Controller support."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Dynamic Canonical & OpenGraph URL Resolution -->
+    <script>
+      (function () {
+        try {
+          var url = window.location.origin + window.location.pathname;
+          var link = document.createElement('link');
+          link.rel = 'canonical';
+          link.href = url;
+          document.head.appendChild(link);
+          var ogUrl = document.createElement('meta');
+          ogUrl.setAttribute('property', 'og:url');
+          ogUrl.content = url;
+          document.head.appendChild(ogUrl);
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Schema.org Structured Data for Google Rich Snippets -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": ["WebApplication", "VideoGame"],
+        "name": "THE ARTIFACT",
+        "applicationCategory": "GameApplication",
+        "genre": ["Action", "Shooter", "3D Arena"],
+        "operatingSystem": "All",
+        "playMode": "SinglePlayer",
+        "gamePlatform": ["Web Browser", "PC", "Mobile", "Gamepad Controller"],
+        "description": "A 3D pixel-styled arena shooter web game featuring Story chapters, Boss Waves, Free for All bots, 7 playable characters, weapon and skin shops, custom crosshairs, and PC, Mobile, and Controller support.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

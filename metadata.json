@@ -1,0 +1,6 @@
+{
+  "name": "THE ARTIFACT",
+  "description": "THE ARTIFACT — 3D arena shooter web game with Story chapters, Waves + Boss, Free for All, 7 heroes, weapon & skin shops, custom crosshairs, and PC, Mobile & Controller support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
